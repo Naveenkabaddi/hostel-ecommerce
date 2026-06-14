@@ -1,0 +1,57 @@
+﻿[
+    {
+        "file":  "book1.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Bodo_language_textbooks.jpg"
+    },
+    {
+        "file":  "book2.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Book._Grigory_Landsberg._Physics._img_01.jpg"
+    },
+    {
+        "file":  "earbuds.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:ActiveSound_wireless_earbuds_by_Hykker_(POJM200483).jpg"
+    },
+    {
+        "file":  "energy.jpg",
+        "source":  "https://www.flickr.com/photos/33907867@N02/6835511344",
+        "title":  "3D printed energy drink can - Made on a 3D Systems ZPrinter 650",
+        "creator":  "Creative Tools",
+        "license":  "by"
+    },
+    {
+        "file":  "geometry.jpg",
+        "source":  "https://www.flickr.com/photos/10504927@N08/3504195012",
+        "title":  "One Geometry Set",
+        "creator":  "uncultured",
+        "license":  "by-nc-sa"
+    },
+    {
+        "file":  "hoodie.jpg",
+        "source":  "https://www.flickr.com/photos/56087830@N00/9026503391",
+        "title":  "LSE hoodie #hoodie #clothes #lse",
+        "creator":  "markhillary",
+        "license":  "by"
+    },
+    {
+        "file":  "noodles.jpg",
+        "source":  "https://www.flickr.com/photos/88845248@N00/2191743136",
+        "title":  "Instant noodles, anyone?",
+        "creator":  "sweethaa",
+        "license":  "by"
+    },
+    {
+        "file":  "notebook.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Notebook_writing.jpg"
+    },
+    {
+        "file":  "tshirt.jpg",
+        "source":  "https://www.flickr.com/photos/113286431@N02/11747442635",
+        "title":  "Army T Shirt, clothing",
+        "creator":  "jordonb28",
+        "license":  "by"
+    },
+    {
+        "file":  "usbhub.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:2023_Hub_USB_2.0.jpg"
+    }
+]
